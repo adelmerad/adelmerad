@@ -47,7 +47,7 @@ I'm **Adel Merad**, a full-stack developer and Software Engineering Master's stu
 - [**Threads and Semaphores Visualizer**](https://github.com/adelmerad/thread-animation) — Step-by-step animation of POSIX threads and semaphores, with a beginner's guide — [live](https://adelmerad.github.io/thread-animation/) · [article](https://adelmerad.github.io/blog-race-condition.html) (JavaScript)
 - [**Printer Allocation Monitor**](https://github.com/adelmerad/printer-allocation-monitor) — Interactive simulator of a synchronization monitor, with step-by-step animation and starvation detection — [live](https://adelmerad.github.io/printer-allocation-monitor/) · [article](https://adelmerad.github.io/blog-printer-monitor.html) (JavaScript, Canvas)
 - [**El-Tarf Land Cover**](https://github.com/adelmerad/el-tarf-land-cover) — Land cover classification from Sentinel-2 imagery, based on my internship at ASAL (Google Earth Engine)
-- [**Software Project Planning**](https://github.com/adelmerad/software-project-planning) — Full schedule of a software project: WBS, dependencies, resources, critical path and a generated Gantt chart — [article](https://adelmerad.github.io/blog-project-planning.html) (Microsoft Project)
+- [**Software Project Planning**](https://github.com/adelmerad/software-project-planning) — Schedule of a software project built step by step: WBS, all four dependency types, critical path, resources and costs, and a generated Gantt chart — [article on the first version](https://adelmerad.github.io/blog-project-planning.html) (Microsoft Project, Python)
 
 ## 🛠️ Other Projects
 
