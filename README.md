@@ -1,5 +1,5 @@
 ## Hi there 👋
- 
+
 I'm **Adel Merad**, a full-stack developer and Software Engineering Master's student at **USTHB** (Algiers). I like building things end to end — from the database and the API to the interface people actually use. ☕💻
 
 🌐 **Portfolio:** [adelmerad.github.io](https://adelmerad.github.io) (EN · FR · AR) · ✍️ **Blog:** [articles](https://adelmerad.github.io/blog.html) · 📄 **CV:** [English](https://adelmerad.github.io/assets/Adel_Merad_CV_EN.pdf) | [Français](https://adelmerad.github.io/assets/Adel_Merad_CV_FR.pdf)
