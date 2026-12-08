@@ -32,11 +32,11 @@ I'm **Adel Merad**, a full-stack developer and Software Engineering Master's stu
 
 ## ✍️ Latest Articles
 
-- [**The demo said spam: three bugs in a 98% accurate classifier**](https://adelmerad.github.io/blog-sms-spam.html) — predictions that skipped the preprocessing, a ROC AUC computed on labels, a balancing step that changed nothing, and whether Naive Bayes really wins
-- [**260 days of slack is a bug: recomputing my MS Project plan**](https://adelmerad.github.io/blog-project-planning.html) — the critical path recomputed in Python, and three problems the tool let through: a missing link, a team at 300%, and a calendar without the religious holidays
-- [**Why the last page is slow: cursor pagination in practice**](https://adelmerad.github.io/blog-pagination.html) — OFFSET vs cursor on a million rows, the row that appears twice, what a Django REST cursor contains, and React Query's useInfiniteQuery
-- [**Seven printers out of five: the bug in my monitor simulator**](https://adelmerad.github.io/blog-printer-monitor.html) — a synchronization monitor that counted free printers but not who held them, and two kinds of starvation in the same rules
-- [**The bug my thread animation never showed**](https://adelmerad.github.io/blog-race-condition.html) — a real race condition in C: two threads, one counter, up to 43% lost updates, and what a lock really costs
+- [**The demo said spam: three bugs in a 98% accurate classifier**](https://adelmerad.github.io/blog-sms-spam.html) — predictions that skipped preprocessing, a ROC AUC computed on labels, and a balancing step that did nothing
+- [**260 days of slack is a bug: recomputing my MS Project plan**](https://adelmerad.github.io/blog-project-planning.html) — the critical path recomputed in Python: a missing link, a team at 300% and no religious holidays
+- [**Why the last page is slow: cursor pagination in practice**](https://adelmerad.github.io/blog-pagination.html) — OFFSET vs cursor on a million rows, applied to a Django REST and React Query app
+- [**Seven printers out of five: the bug in my monitor simulator**](https://adelmerad.github.io/blog-printer-monitor.html) — a monitor that counted free printers but not who held them, and two kinds of starvation
+- [**The bug my thread animation never showed**](https://adelmerad.github.io/blog-race-condition.html) — a real race condition in C: up to 43% lost updates, and a lock 100× slower
 
 ➡️ **[All 17 articles on my blog](https://adelmerad.github.io/blog.html)**
 
